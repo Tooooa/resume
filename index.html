@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="谭进，北京邮电大学网络空间安全专业本科生，研究方向包括 LLM Agent 安全、行为水印、攻击预测与多模态感知。"
+    />
+    <title>谭进 | Personal Portfolio</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' fill='%23f9f8f6'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%231a1a1a'/%3E%3Ccircle cx='21' cy='11' r='3' fill='%23d4af37'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-field" aria-hidden="true"></canvas>
+    <div class="paper-grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首页">谭进</a>
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#research">科研</a>
+        <a href="#projects">项目</a>
+        <a href="#coursework">课程</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="vertical-label">Portfolio / Vol. 01</p>
+        <div class="hero-copy">
+          <p class="eyebrow">Cybersecurity · LLM Agents · Secure AI</p>
+          <h1>谭进</h1>
+          <p class="hero-lede">
+            北京邮电大学网络空间安全学院本科生，关注智能体安全、行为水印、
+            多节点攻击预测与 6G ISAC 场景下的多模态智能感知。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#research">
+              <span>查看科研</span>
+            </a>
+            <a
+              class="button button-secondary"
+              href="https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=74HlXekAAAAJ"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Google Scholar
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="核心信息">
+        <div>
+          <span>GPA</span>
+          <strong>3.73 / 4.0</strong>
+        </div>
+        <div>
+          <span>Rank</span>
+          <strong>14 / 93</strong>
+        </div>
+        <div>
+          <span>Paper</span>
+          <strong>ACL 2026 Main</strong>
+        </div>
+        <div>
+          <span>English</span>
+          <strong>CET4 584 · CET6 538</strong>
+        </div>
+      </section>
+
+      <section class="section intro">
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2>教育背景</h2>
+        </div>
+        <div class="intro-body">
+          <p>
+            就读于北京邮电大学网络空间安全学院，网络空间安全专业，预计 2027 年 6 月毕业。
+            课程覆盖网络安全、计算机网络、操作系统、数据库、编译原理、数据结构与 Python
+            高级语言程序设计。
+          </p>
+        </div>
+      </section>
+
+      <section class="section dark-section" id="research">
+        <div class="section-heading">
+          <p class="eyebrow">Research</p>
+          <h2>科研经历</h2>
+        </div>
+
+        <div class="research-list">
+          <article class="research-item">
+            <div class="item-index">01</div>
+            <div class="item-body">
+              <div class="item-topline">
+                <h3>AgentMark: Utility-Preserving Behavioral Watermarking for Agents</h3>
+                <span>2025.09 - 2026.01</span>
+              </div>
+              <p class="item-meta">ACL 2026 Main Accepted · CCF-A · Co-first Author</p>
+              <p>
+                面向 LLM Agent 黑盒溯源难题，提出 AgentMark 行为水印框架，将多比特标识嵌入规划决策轨迹，
+                在保持任务效用的同时实现运行级追踪与版权保护。
+              </p>
+              <p>
+                完成 ALFWorld、ToolBench 等多环境实验，验证水印容量、鲁棒性与效用保持能力；
+                构建可视化鉴别前端并开源框架代码。
+              </p>
+              <a class="inline-link" href="https://github.com/Tooooa/AgentMark" target="_blank" rel="noreferrer">
+                Tooooa / AgentMark
+              </a>
+            </div>
+          </article>
+
+          <article class="research-item">
+            <div class="item-index">02</div>
+            <div class="item-body">
+              <div class="item-topline">
+                <h3>LLM-Based Attack Prediction via Fusing Situations of Massive Mobile Nodes</h3>
+                <span>2025.03 - 2025.06</span>
+              </div>
+              <p class="item-meta">WCNC 2026 Accepted · CCF-C · 2nd Author</p>
+              <p>
+                面向 AI 边缘网络中异构移动节点的安全态势预测问题，提出 LLM-ATP 跨节点时空融合方法，
+                建模多设备攻击事件间的关联传播特征。
+              </p>
+              <p>
+                设计情境融合提示策略，将分散节点日志组织为结构化推理上下文，
+                在多场景实验中提升攻击预测准确率与时效性。
+              </p>
+            </div>
+          </article>
+
+          <article class="research-item">
+            <div class="item-index">03</div>
+            <div class="item-body">
+              <div class="item-topline">
+                <h3>Chatting via Beams: A Novel LLM Sensing Method to Align Radio with Text and Vision</h3>
+                <span>2025.07 - 至今</span>
+              </div>
+              <p class="item-meta">IEEE TMC 2026 Under Review · CCF-A · 6th Author</p>
+              <p>
+                参与面向 6G ISAC 场景的无线感知大模型研究，分析 LLaVA/VLM 跨模态融合机制与端云协同推理流程，
+                探索以 RF 感知和轻量语义表示替代实时视觉上传的空间推理方案。
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects & Awards</p>
+          <h2>项目与竞赛</h2>
+        </div>
+        <div class="split-list">
+          <article>
+            <span>2025.04</span>
+            <h3>第十六届全国大学生数学竞赛</h3>
+            <p>国家级二等奖</p>
+          </article>
+          <article>
+            <span>2026.07 - 2027.06</span>
+            <h3>北京市自然科学基金本科生“启研”计划</h3>
+            <p>
+              作为项目组主要成员，参与“面向 Agent 互联网的可证安全隐蔽通信技术”研究，
+              负责智能体协作过程中的时序拟真、任务流驱动掩护与交互指纹伪装。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section coursework" id="coursework">
+        <div class="section-heading">
+          <p class="eyebrow">Coursework</p>
+          <h2>课业成绩</h2>
+        </div>
+        <div class="course-grid">
+          <div><span>96</span>Web开发技术基础</div>
+          <div><span>95</span>网络安全</div>
+          <div><span>94</span>数据库技术与应用</div>
+          <div><span>93</span>计算机网络</div>
+          <div><span>92</span>操作系统</div>
+          <div><span>91</span>Python高级语言程序设计</div>
+          <div><span>90</span>概率论与数理统计</div>
+          <div><span>90</span>编译原理与技术</div>
+          <div><span>90</span>数据结构</div>
+        </div>
+      </section>
+
+      <section class="section honors">
+        <div class="section-heading">
+          <p class="eyebrow">Honors</p>
+          <h2>校园经历与荣誉</h2>
+        </div>
+        <div class="honor-grid">
+          <p>北京邮电大学“卓越领导力提升实验班”（第三期）成员</p>
+          <p>网络空间安全学院萤火志愿者协会部长</p>
+          <p>北京邮电大学学校辩论队成员</p>
+          <p>2024-2025 校二等奖学金 · 优秀学生干部</p>
+          <p>2023-2024 校二等奖学金 · 三好学生</p>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>联系我</h2>
+        </div>
+        <div class="contact-panel">
+          <a href="mailto:tanjinanin@bupt.edu.cn">tanjinanin@bupt.edu.cn</a>
+          <a href="tel:+8613260056496">(+86) 13260056496</a>
+          <a
+            href="https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=74HlXekAAAAJ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Google Scholar
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Tan Jin</span>
+      <span>Network Space Security · BUPT</span>
+    </footer>
+
+    <script src="./particles.js"></script>
+  </body>
+</html>
